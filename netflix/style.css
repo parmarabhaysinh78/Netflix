@@ -1,0 +1,389 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  background-color: black;
+  overflow-x: hidden;
+}
+
+.bg {
+  position: absolute;
+  width: 1500px;
+  height: 600px;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(50%);
+}
+
+.eng {
+  z-index: -1;
+  color: white;
+}
+
+.logo {
+  margin-top: 20px;
+  margin-left: 105px;
+  width: 180px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-right: 105px;
+  margin-top: 20px;
+}
+
+.navbuttons select {
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 6px 12px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.signin-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 7px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.center {
+  text-align: center;
+  margin-top: 130px;
+  padding: 0 20px;
+}
+
+.center h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.center p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.email input {
+  padding: 15px;
+  width: 375px;
+  font-size: 16px;
+  background: black;
+  border: 1px solid gray;
+  border-radius: 4px;
+  color: white;
+}
+
+.email button {
+  padding: 15px 25px;
+  font-size: 18px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.trending {
+  color: white;
+  margin-top: 180px;
+  margin-left: 120px;
+}
+
+.cards {
+  padding-left: 0;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin-left: 120px;
+}
+
+.movie-card-poster,
+.movie-card-poster-1,
+.movie-card-poster-2,
+.movie-card-poster-3,
+.movie-card-poster-4 {
+  height: 250px;
+  width: 180px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  margin-top: 30px;
+  border-radius: 10px;
+  position: relative;
+  flex-shrink: 0;
+  transition: transform 0.5s ease-in-out;
+}
+
+.movie-card-poster:hover,
+.movie-card-poster-1:hover,
+.movie-card-poster-2:hover,
+.movie-card-poster-3:hover,
+.movie-card-poster-4:hover {
+  transform: scale(1.05);
+}
+
+.movie-card-poster {
+  background-image: url("./assets/mo1.webp");
+}
+
+.movie-card-poster-1 {
+  background-image: url("./assets/mo2.webp");
+}
+
+.movie-card-poster-2 {
+  background-image: url("./assets/mo3.webp");
+}
+
+.movie-card-poster-3 {
+  background-image: url("./assets/mo4.webp");
+}
+
+.movie-card-poster-4 {
+  background-image: url("./assets/mo5.webp");
+}
+
+.movie-cards {
+  counter-reset: movie-rank;
+  position: relative;
+  overflow: visible;
+}
+
+.movie-cards::-webkit-scrollbar {
+  display: none;
+}
+
+.movie-card-poster,
+.movie-card-poster-1,
+.movie-card-poster-2,
+.movie-card-poster-3,
+.movie-card-poster-4 {
+  counter-increment: movie-rank;
+}
+
+.movie-card-poster::before,
+.movie-card-poster-1::before,
+.movie-card-poster-2::before,
+.movie-card-poster-3::before,
+.movie-card-poster-4::before {
+  position: absolute;
+  content: counter(movie-rank);
+  font-size: 120px;
+  font-weight: 1000;
+  bottom: -15px;
+  left: -30px;
+  color: white;
+
+}
+
+
+.Frequently-Questions {
+  margin-left: 50px;
+  margin-top: 10px;
+  height: 75px;
+  width: 1150px;
+  background-color: #303030;
+}
+.Frequently-Questions:hover {
+
+  background-color: #414141;
+}
+
+.join {
+  color: white;
+  width: 1616px;
+  margin: 50px ;
+}
+
+.join h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 0 25px;
+}
+
+.box {
+  display:flex;
+  gap: 20px;
+  width: 1632px;
+  margin-left: 100px;
+}
+
+.small-box {
+  width: 250px;
+  height:250px ;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1b2246, #1c1830,#200f17);
+  color: white;
+  padding: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.small-box h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 20px;
+  padding-top: 10px;
+}
+
+.paragraph {
+  color: #b8b8c2;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.computer,
+.computer-1 {
+  position: absolute;
+  right: 25px;
+  bottom: 10px;
+}
+
+.computer img,
+.computer-1 img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.questions {
+  color: white;
+  font-size: 25px;
+  padding: 20px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.questions p {
+  margin: 0;
+}
+
+.fa-plus {
+  font-size: 30px;
+}
+
+
+.disription {
+  width: 1275px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.para-1 {
+  color: white;
+  text-align: center;
+  font-size: 18px;
+}
+
+.email-get {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.email-1 {
+  height: 50px;
+  width: 500px;
+  border: 1px solid #b8b9b9;
+  text-align: start;
+  border-radius: 3px;
+  font-size: 20px;
+  color: #b8b9b9;
+  background-color: #0f0f0f;
+  padding: 12px;
+}
+
+.get-btn-1 {
+  height: 50px;
+  width: 240px;
+  font-size: 20px;
+  font-weight: 600;
+  background-color: #c11119;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
+.footer {
+  color: #b3b3b3;
+  width: 1275px;
+  margin: 40px auto;
+}
+
+div a {
+  color: #b3b3b3;
+}
+
+.list {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: 1000px;
+  color: #b3b3b3;
+}
+
+.list-1 {
+  list-style: none;
+  padding: 0;
+  line-height: 2;
+  width: 300px;
+  margin-left: 100px;
+}
+
+.list-1 a {
+  color: #b3b3b3;
+  font-size: 14px;
+}
+
+.language-1 {
+  height: 40px;
+  width: 110px;
+  border: 1px solid white;
+  color: white;
+  border-radius: 5px;
+  position: relative;
+  background-color: transparent;
+  font-size: 18px;
+  margin-left: 100px;
+
+}
+
+.language-1 option {
+  color: black;
+}
+
+.footer {
+  width: 1275px;
+  margin: 20px auto;
+  margin-left: 100px;
+  
+}
+
+footer p {
+  color: #b3b3b3;
+  font-size: 14px;
+  margin-left: 100px;
+}
+.fa-solid fa-language{
+  color: white;
+  z-index: -1;
+}
