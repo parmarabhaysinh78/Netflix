@@ -1,3 +1,9 @@
+live url:https://netflix-netflix.vercel.app/
+
+
+
+
+
 # Netflix Clone Website 🎬
 
 A responsive Netflix-inspired website built using **HTML5 and CSS3**. This project recreates the look and feel of the Netflix India homepage, including the navigation bar, hero section, trending movies, membership benefits, frequently asked questions, and footer.
